@@ -29,7 +29,7 @@ resource "aws_instance" "master" {
   # https://docs.openshift.org/latest/install_config/install/host_preparation.html#configuring-docker-storage
   ebs_block_device {
     device_name = "/dev/sdf"
-    volume_size = 80
+    volume_size = 800000
   }
 
   key_name = "${var.key_name}"
